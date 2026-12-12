@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Demostración de privacidad</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #101827;
+      color: white;
+      display: grid;
+      place-items: center;
+      min-height: 90vh;
+      padding: 20px;
+    }
+    main {
+      max-width: 380px;
+      background: #1e293b;
+      padding: 25px;
+      border-radius: 16px;
+      text-align: center;
+    }
+    button {
+      background: #16a34a;
+      color: white;
+      border: 0;
+      padding: 14px 22px;
+      border-radius: 9px;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h2>Demostración de privacidad</h2>
+    <p>
+      Esta página permite probar un registro de visitas.
+      Si aceptás, se registrará la fecha y hora de tu visita
+      y la dirección IP para estimar tu ubicación aproximada.
+    </p>
+    <p>Los datos serán visibles únicamente para el administrador.</p>
+    <button onclick="alert('Demostración: consentimiento registrado localmente.')">
+      Aceptar y continuar
+    </button>
+  </main>
+</body>
+</html>
